@@ -1,0 +1,28 @@
+       school           sex           age             address         famsize         Pstatus         Medu            Fedu              Mjob    
+ Length   :649   Length   :649   Min.   :15.00   Length   :649   Length   :649   Length   :649   Min.   :0.000   Min.   :0.000   Length   :649  
+ N.unique :  2   N.unique :  2   1st Qu.:16.00   N.unique :  2   N.unique :  2   N.unique :  2   1st Qu.:2.000   1st Qu.:1.000   N.unique :  5  
+ N.blank  :  0   N.blank  :  0   Median :17.00   N.blank  :  0   N.blank  :  0   N.blank  :  0   Median :2.000   Median :2.000   N.blank  :  0  
+ Min.nchar:  2   Min.nchar:  1   Mean   :16.74   Min.nchar:  1   Min.nchar:  3   Min.nchar:  1   Mean   :2.515   Mean   :2.307   Min.nchar:  5  
+ Max.nchar:  2   Max.nchar:  1   3rd Qu.:18.00   Max.nchar:  1   Max.nchar:  3   Max.nchar:  1   3rd Qu.:4.000   3rd Qu.:3.000   Max.nchar:  8  
+                                 Max.   :22.00                                                   Max.   :4.000   Max.   :4.000                  
+        Fjob           reason         guardian     traveltime      studytime        failures          schoolsup         famsup           paid    
+ Length   :649   Length   :649   Length   :649   Min.   :1.000   Min.   :1.000   Min.   :0.0000   Length   :649   Length   :649   Length   :649  
+ N.unique :  5   N.unique :  4   N.unique :  3   1st Qu.:1.000   1st Qu.:1.000   1st Qu.:0.0000   N.unique :  2   N.unique :  2   N.unique :  2  
+ N.blank  :  0   N.blank  :  0   N.blank  :  0   Median :1.000   Median :2.000   Median :0.0000   N.blank  :  0   N.blank  :  0   N.blank  :  0  
+ Min.nchar:  5   Min.nchar:  4   Min.nchar:  5   Mean   :1.569   Mean   :1.931   Mean   :0.2219   Min.nchar:  2   Min.nchar:  2   Min.nchar:  2  
+ Max.nchar:  8   Max.nchar: 10   Max.nchar:  6   3rd Qu.:2.000   3rd Qu.:2.000   3rd Qu.:0.0000   Max.nchar:  3   Max.nchar:  3   Max.nchar:  3  
+                                                 Max.   :4.000   Max.   :4.000   Max.   :3.0000                                                  
+     activities       nursery          higher         internet        romantic       famrel         freetime        goout            Dalc      
+ Length   :649   Length   :649   Length   :649   Length   :649   Length   :649   Min.   :1.000   Min.   :1.00   Min.   :1.000   Min.   :1.000  
+ N.unique :  2   N.unique :  2   N.unique :  2   N.unique :  2   N.unique :  2   1st Qu.:4.000   1st Qu.:3.00   1st Qu.:2.000   1st Qu.:1.000  
+ N.blank  :  0   N.blank  :  0   N.blank  :  0   N.blank  :  0   N.blank  :  0   Median :4.000   Median :3.00   Median :3.000   Median :1.000  
+ Min.nchar:  2   Min.nchar:  2   Min.nchar:  2   Min.nchar:  2   Min.nchar:  2   Mean   :3.931   Mean   :3.18   Mean   :3.185   Mean   :1.502  
+ Max.nchar:  3   Max.nchar:  3   Max.nchar:  3   Max.nchar:  3   Max.nchar:  3   3rd Qu.:5.000   3rd Qu.:4.00   3rd Qu.:4.000   3rd Qu.:2.000  
+                                                                                 Max.   :5.000   Max.   :5.00   Max.   :5.000   Max.   :5.000  
+      Walc          health         absences            G1             G2              G3       
+ Min.   :1.00   Min.   :1.000   Min.   : 0.000   Min.   : 0.0   Min.   : 0.00   Min.   : 0.00  
+ 1st Qu.:1.00   1st Qu.:2.000   1st Qu.: 0.000   1st Qu.:10.0   1st Qu.:10.00   1st Qu.:10.00  
+ Median :2.00   Median :4.000   Median : 2.000   Median :11.0   Median :11.00   Median :12.00  
+ Mean   :2.28   Mean   :3.536   Mean   : 3.659   Mean   :11.4   Mean   :11.57   Mean   :11.91  
+ 3rd Qu.:3.00   3rd Qu.:5.000   3rd Qu.: 6.000   3rd Qu.:13.0   3rd Qu.:13.00   3rd Qu.:14.00  
+ Max.   :5.00   Max.   :5.000   Max.   :32.000   Max.   :19.0   Max.   :19.00   Max.   :19.00  

@@ -1,0 +1,14 @@
+   StudentID        Age        Gender  School      Absences                   StudyTime         G1             G2              G3         AverageGrade   
+ Min.   :  1   Min.   :15.00   F:383   GP:423   Min.   : 0.000   Less than 2 hours :212   Min.   : 0.0   Min.   : 0.00   Min.   : 0.00   Min.   : 1.333  
+ 1st Qu.:163   1st Qu.:16.00   M:266   MS:226   1st Qu.: 0.000   2 to 5 hours      :305   1st Qu.:10.0   1st Qu.:10.00   1st Qu.:10.00   1st Qu.:10.000  
+ Median :325   Median :17.00                    Median : 2.000   5 to 10 hours     : 97   Median :11.0   Median :11.00   Median :12.00   Median :11.667  
+ Mean   :325   Mean   :16.74                    Mean   : 3.659   More than 10 hours: 35   Mean   :11.4   Mean   :11.57   Mean   :11.91   Mean   :11.625  
+ 3rd Qu.:487   3rd Qu.:18.00                    3rd Qu.: 6.000                            3rd Qu.:13.0   3rd Qu.:13.00   3rd Qu.:14.00   3rd Qu.:13.333  
+ Max.   :649   Max.   :22.00                    Max.   :32.000                            Max.   :19.0   Max.   :19.00   Max.   :19.00   Max.   :18.667  
+ GradeProgression     Passed          AcademicStatus NoAbsence       AverageGradeRounded
+ Min.   :-11.0000   Mode :logical   Length   :649    Mode :logical   Min.   : 1.33      
+ 1st Qu.:  0.0000   FALSE:100       N.unique :  2    FALSE:405       1st Qu.:10.00      
+ Median :  1.0000   TRUE :549       N.blank  :  0    TRUE :244       Median :11.67      
+ Mean   :  0.5069                   Min.nchar:  6                    Mean   :11.63      
+ 3rd Qu.:  1.0000                   Max.nchar:  6                    3rd Qu.:13.33      
+ Max.   : 11.0000                                                    Max.   :18.67      
